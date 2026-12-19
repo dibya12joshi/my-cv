@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    color: #333;
+    background: #ffffff;
+}
+.header {
+    background: #142d4e;
+    color: white;
+    padding: 18px 0;
+}
+.container {
+    width: 85%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+nav a {
+    color: rgb(42, 15, 15);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #61c0ff;
+}
