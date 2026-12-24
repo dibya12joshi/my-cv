@@ -42,7 +42,7 @@
     <header class="header">
         <div class="container nav-container">
 
-            <h2>Dibya Joshi</h2>
+            <h2 >Dibya Joshi</h2>
 
             <nav>
                 <a href="#home">Home</a>
@@ -67,9 +67,14 @@
 
                     <p class="welcome">WELCOME TO MY PERSONAL CV</p>
 
-                    <h1>Hello, I'm <span>Dibya Joshi</span></h1>
+                    <!-- Inline CSS 1 -->
+                    <h1 style="color: #48c821;">
+                        Hello, I'm <span>Dibya Joshi</span>
+                    </h1>
 
-                    <h3>Computer Engineering Student</h3>
+                    <p style="font-size: 18px; color: palevioletred;">
+    I am a Computer Engineering student.
+</p>
 
                     <p>
                         I am a passionate Computer Engineering student
@@ -116,7 +121,9 @@
 
                 <h2 class="section-heading">Career Objective</h2>
 
-                <p class="objective">
+                <!-- Inline CSS 2 -->
+                <p class="objective"
+                   style="font-size: 17px; line-height: 1.6;">
                     To build a successful career in the field of
                     Computer Engineering by continuously improving
                     my technical and creative skills. I aim to gain
@@ -334,7 +341,7 @@
 
                         <label for="email">Email Address</label>
 
-                        <!-- Email Regex Validation Added -->
+                        <!-- Email Regex Validation -->
                         <input type="email" id="email"
                         name="email"
                         placeholder="Enter your email"
@@ -354,7 +361,9 @@
                         rows="5" placeholder="Write your message here..."
                         required></textarea>
 
-                        <button type="submit" class="btn">
+                        <!-- Inline CSS 3 -->
+                        <button type="submit" class="btn"
+                        style="background-color: #173b65; color: white; padding: 12px 25px;">
                             Submit Message
                         </button>
 
